@@ -44,8 +44,6 @@ src/                 Data contracts, model training, evaluation and inference
 tests/               CPU and synthetic checks
 ```
 
-The structure takes inspiration from the separation of training code, examples and tests in [Mistral's fine-tuning repository](https://github.com/mistralai/mistral-finetune), which is archived. This project uses its own task-specific code; it is not a Mistral training implementation.
-
 ## Get started
 
 ```bash
