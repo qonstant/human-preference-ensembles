@@ -1,0 +1,101 @@
+{
+  "scope": "Saved BF16 2048-token holdout predictions; no GPU inference; rank is computed separately per subset",
+  "selection": {
+    "rows": 5748,
+    "fast_probability_blend": 0.894701504028969,
+    "full_fixed_probability_blend": 0.8721140823684954,
+    "individual": {
+      "qwen3_14b": 0.9114182799518434,
+      "qwen25_14b": 0.9057665617751884,
+      "qwen3_8b": 0.9211061673178246,
+      "llama31_8b": 0.9547596728858004,
+      "modernbert": 1.0898445686361202
+    },
+    "coverage": {
+      "0": {
+        "rows_routed": 0,
+        "cascade_log_loss": 0.8911527132955809,
+        "uniform_fallback": 0,
+        "random_mean": null,
+        "random_sd": null
+      },
+      "0.25": {
+        "rows_routed": 1437,
+        "cascade_log_loss": 0.8838558208783618,
+        "uniform_fallback": 0,
+        "random_mean": 0.8865092145039019,
+        "random_sd": 0.0011795741272228428
+      },
+      "0.35": {
+        "rows_routed": 2012,
+        "cascade_log_loss": 0.8815564843652604,
+        "uniform_fallback": 0,
+        "random_mean": 0.8851071005390244,
+        "random_sd": 0.0010145681737513158
+      },
+      "0.45": {
+        "rows_routed": 2587,
+        "cascade_log_loss": 0.8792779830729933,
+        "uniform_fallback": 0,
+        "random_mean": 0.8831781512658083,
+        "random_sd": 0.0012901217592866123
+      },
+      "1": {
+        "rows_routed": 5748,
+        "cascade_log_loss": 0.8730897808464625,
+        "uniform_fallback": 0,
+        "random_mean": null,
+        "random_sd": null
+      }
+    }
+  },
+  "check": {
+    "rows": 5749,
+    "fast_probability_blend": 0.893514824099292,
+    "full_fixed_probability_blend": 0.8696478278113593,
+    "individual": {
+      "qwen3_14b": 0.9015950416362821,
+      "qwen25_14b": 0.911288336595191,
+      "qwen3_8b": 0.9191228517096599,
+      "llama31_8b": 0.960341946000517,
+      "modernbert": 1.085118983426805
+    },
+    "coverage": {
+      "0": {
+        "rows_routed": 0,
+        "cascade_log_loss": 0.8892524845712662,
+        "uniform_fallback": 0,
+        "random_mean": null,
+        "random_sd": null
+      },
+      "0.25": {
+        "rows_routed": 1438,
+        "cascade_log_loss": 0.8831522915458042,
+        "uniform_fallback": 0,
+        "random_mean": 0.8851093129139381,
+        "random_sd": 0.0010219923764733137
+      },
+      "0.35": {
+        "rows_routed": 2013,
+        "cascade_log_loss": 0.8812721046320986,
+        "uniform_fallback": 0,
+        "random_mean": 0.8831230880453772,
+        "random_sd": 0.001259979666881777
+      },
+      "0.45": {
+        "rows_routed": 2588,
+        "cascade_log_loss": 0.8794040884113068,
+        "uniform_fallback": 0,
+        "random_mean": 0.8813006918621621,
+        "random_sd": 0.0012800893053006256
+      },
+      "1": {
+        "rows_routed": 5749,
+        "cascade_log_loss": 0.8715511219432724,
+        "uniform_fallback": 0,
+        "random_mean": null,
+        "random_sd": null
+      }
+    }
+  }
+}

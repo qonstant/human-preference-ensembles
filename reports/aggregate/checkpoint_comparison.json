@@ -1,0 +1,130 @@
+{
+  "scope": "BF16 held-out logits at 2048 tokens; check is a reused development set, not a Kaggle score",
+  "individual": {
+    "old_qwen3_14b": {
+      "selection": 0.9114182799518434,
+      "check": 0.9015950416362821,
+      "full_holdout": 0.9065062335852989
+    },
+    "new_qwen3_14b": {
+      "selection": 0.9499578640943978,
+      "check": 0.9562052043461076,
+      "full_holdout": 0.9530818059146187
+    },
+    "old_qwen25_14b": {
+      "selection": 0.9057665617751884,
+      "check": 0.911288336595191,
+      "full_holdout": 0.9085276893250009
+    },
+    "new_qwen25_14b": {
+      "selection": 0.9609455521654563,
+      "check": 0.9656656177981281,
+      "full_holdout": 0.9633057902555866
+    },
+    "old_qwen3_8b": {
+      "selection": 0.9211061673178246,
+      "check": 0.9191228517096599,
+      "full_holdout": 0.9201144232601279
+    },
+    "new_qwen3_8b": {
+      "selection": 0.9670062251907575,
+      "check": 0.9706648828928763,
+      "full_holdout": 0.9688357131553988
+    },
+    "old_llama31_8b": {
+      "selection": 0.9547596728858004,
+      "check": 0.960341946000517,
+      "full_holdout": 0.9575510522140168
+    },
+    "new_llama31_8b": {
+      "selection": 1.0097364275286613,
+      "check": 1.0197904053055424,
+      "full_holdout": 1.014763853660634
+    },
+    "old_modernbert": {
+      "selection": 1.0898445686361202,
+      "check": 1.085118983426805,
+      "full_holdout": 1.0874815705176237
+    },
+    "new_modernbert": {
+      "selection": 1.088001150479147,
+      "check": 1.081611519158328,
+      "full_holdout": 1.0848060569361888
+    }
+  },
+  "original_fixed_blend": {
+    "selection_loss": 0.8721140823684954,
+    "check_loss": 0.8696478278113593
+  },
+  "new_only_fit": {
+    "weights": {
+      "new_qwen3_14b": 0.26605734134824055,
+      "new_qwen25_14b": 0.2610125741645416,
+      "new_qwen3_8b": 0.22180212132455202,
+      "new_llama31_8b": 0.15431637049992758,
+      "new_modernbert": 0.09681159266273828
+    },
+    "selection_loss": 0.875048952261999,
+    "check_loss": 0.8770413216302194
+  },
+  "selection_chosen_per_family": {
+    "weights": {
+      "old_qwen3_14b": 0.30336564057655113,
+      "old_qwen25_14b": 0.34169791776905434,
+      "old_qwen3_8b": 0.1660405851408047,
+      "old_llama31_8b": 0.1215751806986305,
+      "new_modernbert": 0.06732067581495943
+    },
+    "selection_loss": 0.872258658665168,
+    "check_loss": 0.8696228765974322
+  },
+  "all_ten_fit_exploratory": {
+    "weights": {
+      "old_qwen3_14b": 0.20635957338844732,
+      "old_qwen25_14b": 0.25684604068594996,
+      "old_qwen3_8b": 0.03626059412410224,
+      "old_llama31_8b": 0.04590534227266906,
+      "old_modernbert": 0.06960624816720895,
+      "new_qwen3_14b": 0.08795087683052039,
+      "new_qwen25_14b": 0.08207354715729823,
+      "new_qwen3_8b": 0.1323384961710672,
+      "new_llama31_8b": 0.0826592812027367,
+      "new_modernbert": 9.338880226187917e-19
+    },
+    "selection_loss": 0.8698102129375852,
+    "check_loss": 0.869867064030485
+  },
+  "cascade_45_percent": {
+    "old": {
+      "selection": {
+        "log_loss": 0.8792779830729933,
+        "uniform_fallback_rows": 0
+      },
+      "check": {
+        "log_loss": 0.8794040884113068,
+        "uniform_fallback_rows": 0
+      }
+    },
+    "new": {
+      "selection": {
+        "log_loss": 0.8914184717699534,
+        "uniform_fallback_rows": 0
+      },
+      "check": {
+        "log_loss": 0.895422551996206,
+        "uniform_fallback_rows": 0
+      }
+    },
+    "selection_chosen": {
+      "selection": {
+        "log_loss": 0.8796928328382214,
+        "uniform_fallback_rows": 0
+      },
+      "check": {
+        "log_loss": 0.8786057401327942,
+        "uniform_fallback_rows": 0
+      }
+    }
+  },
+  "warning": "Weights fitted on selection, check has been used before. Ten-checkpoint blend increases inference cost; no routing or Kaggle/T4/1024 performance is measured."
+}

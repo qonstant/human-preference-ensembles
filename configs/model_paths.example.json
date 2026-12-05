@@ -1,0 +1,7 @@
+{
+  "modernbert": "/absolute/path/to/modernbert-base-snapshot",
+  "qwen3_14b": "/absolute/path/to/qwen3-14b-base-snapshot",
+  "qwen25_14b": "/absolute/path/to/qwen2.5-14b-base-snapshot",
+  "qwen3_8b": "/absolute/path/to/qwen3-8b-base-snapshot",
+  "llama31_8b": "/absolute/path/to/llama3.1-8b-base-snapshot"
+}

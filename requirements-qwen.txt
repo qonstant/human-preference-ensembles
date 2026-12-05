@@ -1,0 +1,8 @@
+# Separate Linux/CUDA environment. Install the cluster-compatible PyTorch build first.
+-r requirements.txt
+torch>=2.6,<3
+transformers==4.57.6
+peft==0.18.1
+accelerate>=1.10,<2
+datasets>=3.6,<5
+safetensors>=0.5,<1

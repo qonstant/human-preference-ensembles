@@ -1,0 +1,37 @@
+{
+  "scope": "Selection-fitted weights; old decoder predictions and continued ModernBERT; 2048-token BF16; 85%/5% replay is not dynamic production coverage",
+  "weights": {
+    "easy": {
+      "modernbert": 0.07645813663761113,
+      "qwen3_8b": 0.44906599587673757,
+      "llama31_8b": 0.4744758674856513
+    },
+    "qwen25_only": {
+      "modernbert": 0.0971823046858129,
+      "qwen3_8b": 0.3040745223538846,
+      "llama31_8b": 0.17611046514818132,
+      "qwen25_14b": 0.42263270781212126
+    },
+    "qwen3_only": {
+      "modernbert": 0.09895694597791753,
+      "qwen3_8b": 0.30495937907245707,
+      "llama31_8b": 0.21431736746763258,
+      "qwen3_14b": 0.38176630748199286
+    },
+    "both": {
+      "modernbert": 0.11657609413771651,
+      "qwen3_8b": 0.022695337599033017,
+      "llama31_8b": 0.0,
+      "qwen3_14b": 0.4885025649129823,
+      "qwen25_14b": 0.3722260033502681
+    }
+  },
+  "selection": {
+    "rows": 5748,
+    "log_loss": 0.8775486831031093
+  },
+  "check": {
+    "rows": 5749,
+    "log_loss": 0.8783641773892151
+  }
+}

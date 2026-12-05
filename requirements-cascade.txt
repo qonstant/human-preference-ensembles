@@ -1,0 +1,12 @@
+# Linux/CUDA: install the cluster-compatible PyTorch wheel first.
+# Mac CPU checks omit bitsandbytes and flash-attn (see docs/reproduction.md).
+-r requirements-qwen.txt
+pyarrow>=19,<24
+lightgbm>=4.6,<5
+catboost>=1.2.8,<2
+tqdm>=4.66,<5
+matplotlib>=3.9,<4
+bitsandbytes>=0.46,<0.50; sys_platform == "linux"
+# SDPA training/inference does not require flash-attn. Only install the separate
+# extension if explicitly selecting --attention flash_attention_2.
+# kaggle is optional and only needed for --download-official.
