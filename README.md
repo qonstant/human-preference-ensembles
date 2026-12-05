@@ -21,48 +21,7 @@ The continuation experiment trained the 1.5-epoch checkpoints for one additional
 
 ## Approach
 
-```mermaid
-flowchart TD
-    input["Prompt + response A + response B"]
-
-    subgraph first["1 · Initial readers"]
-        bert["ModernBERT"]
-        qwen8["Qwen3-8B"]
-        llama["Llama 3.1-8B"]
-    end
-
-    probs["A / B / tie probabilities"]
-    rank["Rank by uncertainty + model disagreement"]
-    queue["Priority queue · selected rows"]
-
-    subgraph extra["2 · Time-budgeted readers"]
-        qwen14["Qwen3-14B"]
-        qwen25["Qwen2.5-14B"]
-    end
-
-    blend["Combine available probabilities"]
-    output["submission.csv · P(A), P(B), P(tie)"]
-
-    input --> bert & qwen8 & llama
-    bert & qwen8 & llama --> probs
-    probs --> rank --> queue
-    input --> queue
-    queue --> qwen14 & qwen25
-    probs --> blend
-    qwen14 & qwen25 --> blend
-    blend --> output
-
-    classDef entry fill:#e8f0fb,stroke:#6b8fc4,color:#17304f
-    classDef small fill:#e1f2ea,stroke:#69a987,color:#123a2a
-    classDef decision fill:#fff1d9,stroke:#c49a4e,color:#513811
-    classDef large fill:#efe8fb,stroke:#9a7cc5,color:#30204b
-    classDef result fill:#dbeef3,stroke:#659aaa,color:#153942
-    class input entry
-    class bert,qwen8,llama small
-    class rank,queue decision
-    class qwen14,qwen25 large
-    class probs,blend,output result
-```
+![Preference prediction cascade: three initial readers score every row; uncertainty and disagreement prioritize rows for two time-limited 14B readers; available probabilities are combined into A, B and tie predictions.](assets/preference-cascade.png)
 
 The final Kaggle cascade is an **experimental routing and probability-blending system**. It is distinct from the fixed five-model blend used in the local ensemble analysis. Its fitted weights and routing behavior depend on which readers actually finish; its time limits are best-effort, not a runtime guarantee. Details and evaluated variants are in [architecture](docs/architecture.md).
 
